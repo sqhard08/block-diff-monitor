@@ -1,0 +1,30 @@
+# Block Diff Monitor - Git Ignore Rules
+
+# Telegram configuration file (contains sensitive tokens)
+telegram.conf
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Runtime files
+*.pid
+*.lock

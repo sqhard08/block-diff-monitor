@@ -1,0 +1,15 @@
+# Telegram Configuration Template
+# Copy this file to telegram.conf and set your actual values
+# Never commit telegram.conf to git!
+
+# Your Telegram Bot Token (get from @BotFather)
+TELEGRAM_BOT_TOKEN="1234567890:ABCdefGHIjklMNOpqrsTUVwxyz-EXAMPLE"
+
+# Your Telegram Chat ID (can be personal chat or group)
+CHAT_ID="-1001234567890"
+
+# To get your actual values:
+# 1. Message @BotFather on Telegram → /newbot → get TELEGRAM_BOT_TOKEN
+# 2. Add bot to chat → send message → visit:
+#    https://api.telegram.org/bot<YOUR_BOT_TOKEN>/getUpdates
+# 3. Find chat.id in the response → use as CHAT_ID
